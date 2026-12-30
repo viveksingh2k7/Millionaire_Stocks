@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-30T05:14:50.272511+00:00",
-  "gbp_usd_rate": 1.273,
+  "fetched_at": "2026-12-30T18:48:34.374008+00:00",
+  "gbp_usd_rate": 1.2706,
   "portfolio": [
     {
       "ticker": "NVDA",
@@ -8,10 +8,10 @@
       "name": "NVIDIA Corporation",
       "shares": 100,
       "avg_cost_usd": 218.66,
-      "price_usd": 140.11,
-      "change_usd": -1.33,
-      "change_pct": -0.9403,
-      "prev_close_raw": 141.44,
+      "price_usd": 136.51,
+      "change_usd": 1.58,
+      "change_pct": 1.171,
+      "prev_close_raw": 134.93,
       "currency": "USD",
       "gbp_usd_rate": null
     },
@@ -21,10 +21,10 @@
       "name": "Apple Inc",
       "shares": 100,
       "avg_cost_usd": 311.23,
-      "price_usd": 343.4,
-      "change_usd": 1.39,
-      "change_pct": 0.4064,
-      "prev_close_raw": 342.01,
+      "price_usd": 338.675,
+      "change_usd": -2.865,
+      "change_pct": -0.8388,
+      "prev_close_raw": 341.54,
       "currency": "USD",
       "gbp_usd_rate": null
     },
@@ -34,10 +34,10 @@
       "name": "Advanced Micro Devices",
       "shares": 100,
       "avg_cost_usd": 523.2,
-      "price_usd": 476.95,
-      "change_usd": -27.99,
-      "change_pct": -5.5432,
-      "prev_close_raw": 504.94,
+      "price_usd": 472.97,
+      "change_usd": -2.67,
+      "change_pct": -0.5613,
+      "prev_close_raw": 475.64,
       "currency": "USD",
       "gbp_usd_rate": null
     },
@@ -47,10 +47,10 @@
       "name": "Tesla Inc",
       "shares": 100,
       "avg_cost_usd": 418.45,
-      "price_usd": 384.24,
-      "change_usd": -7.3,
-      "change_pct": -1.8644,
-      "prev_close_raw": 391.54,
+      "price_usd": 383.804,
+      "change_usd": -8.356,
+      "change_pct": -2.1308,
+      "prev_close_raw": 392.16,
       "currency": "USD",
       "gbp_usd_rate": null
     },
@@ -60,10 +60,10 @@
       "name": "Amazon.com Inc",
       "shares": 100,
       "avg_cost_usd": 253.79,
-      "price_usd": 273.99,
-      "change_usd": 4.37,
-      "change_pct": 1.6208,
-      "prev_close_raw": 269.62,
+      "price_usd": 271.05,
+      "change_usd": -1.78,
+      "change_pct": -0.6524,
+      "prev_close_raw": 272.83,
       "currency": "USD",
       "gbp_usd_rate": null
     },
@@ -73,10 +73,10 @@
       "name": "Meta Platforms Inc",
       "shares": 100,
       "avg_cost_usd": 627.57,
-      "price_usd": 722.07,
-      "change_usd": -0.42,
-      "change_pct": -0.0581,
-      "prev_close_raw": 722.49,
+      "price_usd": 702.24,
+      "change_usd": -29.8,
+      "change_pct": -4.0708,
+      "prev_close_raw": 732.04,
       "currency": "USD",
       "gbp_usd_rate": null
     },
@@ -86,10 +86,10 @@
       "name": "Palantir Technologies",
       "shares": 100,
       "avg_cost_usd": 24.8,
-      "price_usd": 208.53,
-      "change_usd": 1.49,
-      "change_pct": 0.7197,
-      "prev_close_raw": 207.04,
+      "price_usd": 209.93,
+      "change_usd": 4.18,
+      "change_pct": 2.0316,
+      "prev_close_raw": 205.75,
       "currency": "USD",
       "gbp_usd_rate": null
     },
@@ -99,12 +99,12 @@
       "name": "Wise plc (LSE)",
       "shares": 100,
       "avg_cost_usd": 9.85,
-      "price_usd": 12.287,
-      "change_usd": 0.3946,
-      "change_pct": 3.3183,
-      "prev_close_raw": 934.2,
+      "price_usd": 12.1546,
+      "change_usd": 0.033,
+      "change_pct": 0.2725,
+      "prev_close_raw": 954.0,
       "currency": "GBP",
-      "gbp_usd_rate": 1.273
+      "gbp_usd_rate": 1.2706
     },
     {
       "ticker": "MOH",
@@ -112,182 +112,182 @@
       "name": "Molina Healthcare Inc",
       "shares": 100,
       "avg_cost_usd": 299.4,
-      "price_usd": 232.46,
-      "change_usd": 12.37,
-      "change_pct": 5.6204,
-      "prev_close_raw": 220.09,
+      "price_usd": 231.775,
+      "change_usd": 13.215,
+      "change_pct": 6.0464,
+      "prev_close_raw": 218.56,
       "currency": "USD",
       "gbp_usd_rate": null
     }
   ],
   "signal_prices": {
-    "MSFT": {
-      "price": 461.84,
-      "change": 3.08,
-      "change_pct": 0.6714,
-      "prev_close": 458.76
-    },
-    "AMD": {
-      "price": 476.95,
-      "change": -27.99,
-      "change_pct": -5.5432,
-      "prev_close": 504.94
-    },
-    "BA": {
-      "price": 160.87,
-      "change": -0.31,
-      "change_pct": -0.1923,
-      "prev_close": 161.18
-    },
-    "AAPL": {
-      "price": 343.4,
-      "change": 1.39,
-      "change_pct": 0.4064,
-      "prev_close": 342.01
-    },
-    "NKE": {
-      "price": 33.42,
-      "change": 1.03,
-      "change_pct": 3.18,
-      "prev_close": 32.39
-    },
-    "PANW": {
-      "price": 507.71,
-      "change": 14.45,
-      "change_pct": 2.9295,
-      "prev_close": 493.26
-    },
-    "NVDA": {
-      "price": 140.11,
-      "change": -1.33,
-      "change_pct": -0.9403,
-      "prev_close": 141.44
-    },
-    "AMZN": {
-      "price": 273.99,
-      "change": 4.37,
-      "change_pct": 1.6208,
-      "prev_close": 269.62
-    },
-    "PLTR": {
-      "price": 208.53,
-      "change": 1.49,
-      "change_pct": 0.7197,
-      "prev_close": 207.04
-    },
-    "CVS": {
-      "price": 80.39,
-      "change": 1.28,
-      "change_pct": 1.618,
-      "prev_close": 79.11
-    },
-    "CRM": {
-      "price": 156.29,
-      "change": 0.94,
-      "change_pct": 0.6051,
-      "prev_close": 155.35
-    },
-    "NOW": {
-      "price": 80.25,
-      "change": 1.66,
-      "change_pct": 2.1122,
-      "prev_close": 78.59
-    },
-    "MOH": {
-      "price": 232.46,
-      "change": 12.37,
-      "change_pct": 5.6204,
-      "prev_close": 220.09
-    },
-    "META": {
-      "price": 722.07,
-      "change": -0.42,
-      "change_pct": -0.0581,
-      "prev_close": 722.49
-    },
-    "GOOGL": {
-      "price": 285.55,
-      "change": -4.61,
-      "change_pct": -1.5888,
-      "prev_close": 290.16
-    },
-    "SNOW": {
-      "price": 303.62,
-      "change": 6.7,
-      "change_pct": 2.2565,
-      "prev_close": 296.92
-    },
-    "AMAT": {
-      "price": 298.04,
-      "change": -19.71,
-      "change_pct": -6.203,
-      "prev_close": 317.75
-    },
-    "UBER": {
-      "price": 58.86,
-      "change": -1.56,
-      "change_pct": -2.5819,
-      "prev_close": 60.42
-    },
-    "INTU": {
-      "price": 277.85,
-      "change": 1.38,
-      "change_pct": 0.4991,
-      "prev_close": 276.47
+    "DIS": {
+      "price": 134.765,
+      "change": 2.615,
+      "change_pct": 1.9788,
+      "prev_close": 132.15
     },
     "TSLA": {
-      "price": 384.24,
-      "change": -7.3,
-      "change_pct": -1.8644,
-      "prev_close": 391.54
+      "price": 383.804,
+      "change": -8.356,
+      "change_pct": -2.1308,
+      "prev_close": 392.16
     },
-    "NFLX": {
-      "price": 63.03,
-      "change": -0.04,
-      "change_pct": -0.0634,
-      "prev_close": 63.07
+    "PLTR": {
+      "price": 209.93,
+      "change": 4.18,
+      "change_pct": 2.0316,
+      "prev_close": 205.75
     },
-    "ADBE": {
-      "price": 205.01,
-      "change": 2.4,
-      "change_pct": 1.1845,
-      "prev_close": 202.61
-    },
-    "ISRG": {
-      "price": 432.49,
-      "change": 2.59,
-      "change_pct": 0.6025,
-      "prev_close": 429.9
-    },
-    "DIS": {
-      "price": 135.5,
-      "change": 4.77,
-      "change_pct": 3.6487,
-      "prev_close": 130.73
-    },
-    "AVGO": {
-      "price": 397.98,
-      "change": -1.81,
-      "change_pct": -0.4527,
-      "prev_close": 399.79
-    },
-    "INTC": {
-      "price": 57.5,
-      "change": -1.7,
-      "change_pct": -2.8716,
-      "prev_close": 59.2
+    "AMD": {
+      "price": 472.97,
+      "change": -2.67,
+      "change_pct": -0.5613,
+      "prev_close": 475.64
     },
     "PFE": {
-      "price": 26.67,
-      "change": 0.56,
-      "change_pct": 2.1448,
-      "prev_close": 26.11
+      "price": 26.655,
+      "change": 0.385,
+      "change_pct": 1.4656,
+      "prev_close": 26.27
+    },
+    "INTC": {
+      "price": 56.645,
+      "change": -0.225,
+      "change_pct": -0.3956,
+      "prev_close": 56.87
+    },
+    "CVS": {
+      "price": 79.81,
+      "change": 0.64,
+      "change_pct": 0.8084,
+      "prev_close": 79.17
+    },
+    "NOW": {
+      "price": 81.315,
+      "change": 2.415,
+      "change_pct": 3.0608,
+      "prev_close": 78.9
+    },
+    "BA": {
+      "price": 161.15,
+      "change": 0.13,
+      "change_pct": 0.0807,
+      "prev_close": 161.02
+    },
+    "AAPL": {
+      "price": 338.675,
+      "change": -2.865,
+      "change_pct": -0.8388,
+      "prev_close": 341.54
+    },
+    "PANW": {
+      "price": 524.175,
+      "change": 31.295,
+      "change_pct": 6.3494,
+      "prev_close": 492.88
+    },
+    "UBER": {
+      "price": 58.2,
+      "change": -2.72,
+      "change_pct": -4.4649,
+      "prev_close": 60.92
     },
     "T": {
-      "price": 24.41,
-      "change": 0.84,
-      "change_pct": 3.5639,
-      "prev_close": 23.57
+      "price": 24.205,
+      "change": 0.255,
+      "change_pct": 1.0647,
+      "prev_close": 23.95
+    },
+    "ISRG": {
+      "price": 429.85,
+      "change": -1.87,
+      "change_pct": -0.4332,
+      "prev_close": 431.72
+    },
+    "SNOW": {
+      "price": 307.55,
+      "change": 12.96,
+      "change_pct": 4.3993,
+      "prev_close": 294.59
+    },
+    "MOH": {
+      "price": 231.775,
+      "change": 13.215,
+      "change_pct": 6.0464,
+      "prev_close": 218.56
+    },
+    "INTU": {
+      "price": 277.61,
+      "change": -0.41,
+      "change_pct": -0.1475,
+      "prev_close": 278.02
+    },
+    "META": {
+      "price": 702.24,
+      "change": -29.8,
+      "change_pct": -4.0708,
+      "prev_close": 732.04
+    },
+    "ADBE": {
+      "price": 203.27,
+      "change": -2.62,
+      "change_pct": -1.2725,
+      "prev_close": 205.89
+    },
+    "CRM": {
+      "price": 154.335,
+      "change": -0.355,
+      "change_pct": -0.2295,
+      "prev_close": 154.69
+    },
+    "NVDA": {
+      "price": 136.51,
+      "change": 1.58,
+      "change_pct": 1.171,
+      "prev_close": 134.93
+    },
+    "AMAT": {
+      "price": 290.16,
+      "change": -9.79,
+      "change_pct": -3.2639,
+      "prev_close": 299.95
+    },
+    "AVGO": {
+      "price": 394.029,
+      "change": 5.089,
+      "change_pct": 1.3084,
+      "prev_close": 388.94
+    },
+    "NFLX": {
+      "price": 62.755,
+      "change": -0.445,
+      "change_pct": -0.7041,
+      "prev_close": 63.2
+    },
+    "MSFT": {
+      "price": 460.55,
+      "change": 1.64,
+      "change_pct": 0.3574,
+      "prev_close": 458.91
+    },
+    "GOOGL": {
+      "price": 280.795,
+      "change": -9.125,
+      "change_pct": -3.1474,
+      "prev_close": 289.92
+    },
+    "NKE": {
+      "price": 32.68,
+      "change": 0.06,
+      "change_pct": 0.1839,
+      "prev_close": 32.62
+    },
+    "AMZN": {
+      "price": 270.99,
+      "change": -1.84,
+      "change_pct": -0.6744,
+      "prev_close": 272.83
     }
   }
 }
